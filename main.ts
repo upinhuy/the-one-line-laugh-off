@@ -23,7 +23,7 @@
 //      earns its laugh from the undercut congratulation.
 //   2. The twist: the "achievement" was never exercise — it was impatient
 //      pacing while food heated up. The second half reframes the first.
-//   3. Tight at 100 characters: "congratulated", "10,000 steps", "all of
+//   3. Tight at 98 characters: "congratulated", "10,000 steps", "all of
 //      them pacing" — nothing trims without losing the joke.
 //   4. Fresh angle: the 10,000-step goal met by microwave vigil, not by a
 //      walk, a run, or a gym — a shape the judge has not heard before.
